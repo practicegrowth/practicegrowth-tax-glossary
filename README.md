@@ -6,7 +6,7 @@
 
 **Last updated:** August 11, 2026
 
-**Total unique terms:** 1,131
+**Total unique terms:** 1,143
 
 ---
 
@@ -15,7 +15,7 @@
 | File | Contents |
 |------|----------|
 | [`README.md`](README.md) | This file |
-| [`_all-terms.json`](https://github.com/PracticeGrowth/practicegrowth-tax-glossary/blob/main/_all-terms.json) | Machine-readable JSON index — 1,131 terms with definitions and source attribution |
+| [`_all-terms.json`](https://github.com/PracticeGrowth/practicegrowth-tax-glossary/blob/main/_all-terms.json) | Machine-readable JSON index — 1,143 terms with definitions and source attribution |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution guidelines |
 | [`terms/A-C.md`](terms/A-C.md) | A – C (209 terms) |
 | [`terms/D-F.md`](terms/D-F.md) | D – F (211 terms) |
@@ -76,3 +76,7 @@ Definitions are **not** shortened or summarized. We preserve full explanatory co
 ---
 
 *Maintained by PracticeGrowth.Tech — https://www.PracticeGrowth.tech*
+
+## Changelog
+
+- **2026-09-04** — Content-freshness audit pass: 7 terms updated (Saver's Credit -> Saver's Match transition; Bonus Depreciation & Section 179 per OBBBA; Trump Accounts fleshed out with Form 4547 + eligible investments; Rollover per Notice 2026-49; Qualified tips per FS-2026-13; Conservation easements per IR-2026-95). 12 new terms added: Saver's Match, Senior Deduction, Tax Compliance Report, Tax Gap, Trump Account Growth Period, VMT Tax (watchlist), Qualified Overtime Deduction (§225), Qualified Production Property (§168(n)), Qualified Domestic Trust (QDT), Paid Family & Medical Leave Credit (§45S), Business Interest Expense Limitation (§163(j)), Digital Advertising Tax (watchlist). Total: 1,143 terms.

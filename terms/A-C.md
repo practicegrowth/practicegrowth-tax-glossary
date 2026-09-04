@@ -3,8 +3,8 @@
 > Maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**
 ---
 
-**Last updated:** August 11, 2026
-**Entries:** 209 terms | Chunk: A-C
+**Last updated:** September 4, 2026
+**Entries:** 210 terms | Chunk: A-C
 ---
 
 ## # (Numbers/Symbols)
@@ -871,7 +871,11 @@ A bonus is additional compensation received outside of an employee’s regular s
 
 ### Bonus Depreciation
 *Sources (6): TurboTax/Intuit Tax Terms Glossary; Thomson Reuters Tax Glossary; Tax Policy Center Briefing Book; Tax Foundation TaxEDU Glossary; TaxGPT Tax Glossary and more*
-Bonus depreciation is specified in the tax law and allows for taking more depreciation sooner than is generally permitted under straight-line depreciation rules. Bonus depreciation had been changed for qualified assets acquired and placed in service after September 27, 2017. This change allowed for qualified new or used assets acquired after September 29, 2017, to be "expensed" using 100% bonus depreciation. However, the 100% rate was stepped down per the following schedule to 80% in 2023, 60% in 2024, 40% in 2025, and 20% in 2026\. After 2026 there would be no further bonus depreciation. However, in July of 2025, Congress passed, and President Trump signed into law, the "One Big Beautiful Bill" (also known as the Working Families Tax Cut), which permanently restored 100% bonus depreciation for qualified assets acquired and placed in service after January 19, 2025. Taxpayers can make an election to opt out of the new bonus depreciation rules and use 50% bonus first year depreciation per the prior rules for the first tax year ending after September 27, 2017. This bonus "expensing" should not be confused with expensing under Code Section 179 which has entirely separate rules, see "expensing".
+Bonus depreciation is specified in the tax law and allows for taking more depreciation sooner than is generally permitted under straight-line depreciation rules.
+
+**Current law (OBBBA, July 2025):** The "One Big Beautiful Bill" (Working Families Tax Cut) **permanently restored 100% bonus depreciation** for qualified property (both new and used) acquired and placed in service after January 19, 2025. The prior TCJA phase-down schedule (80% in 2023, 60% in 2024, 40% in 2025, 20% in 2026, zero thereafter) no longer applies going forward. Taxpayers may elect out of 100% bonus depreciation and instead apply the prior-law 50% first-year rate for qualified property placed in service during the first tax year ending after January 19, 2025.
+
+**Historical background:** Bonus depreciation was changed for qualified assets acquired and placed in service after September 27, 2017, allowing qualified new or used assets to be "expensed" at 100%, followed by the TCJA phase-down described above until OBBBA's restoration. Related: qualified production property (§168(n)) provides a separate 100% expensing election for certain manufacturing structures. This bonus "expensing" should not be confused with expensing under Code Section 179, which has entirely separate rules — see "expensing". Taxpayers can make an election to opt out of the new bonus depreciation rules and use 50% bonus first year depreciation per the prior rules for the first tax year ending after September 27, 2017. This bonus "expensing" should not be confused with expensing under Code Section 179 which has entirely separate rules, see "expensing".
 **Additional context from other sources:**
 
 > Also called accelerated depreciation, bonus depreciation allows businesses and self-employed people to deduct the cost of capital business expenses more quickly than standard depreciation rules would allow. For example, a capital expense that qualifies for 100% bonus depreciation can be fully written off in a single year, while 50% bonus depreciation would mean that half of an asset's cost could be deducted during the first year of the asset's useful life.
@@ -952,6 +956,12 @@ Business owners and **self-employed** people may generally deduct expenses relat
 ---
 
 ## C
+
+### Business Interest Expense Limitation (§163(j))
+*Sources (3): IRC §163(j) as amended by OBBBA; IRS Fact Sheet FS-2026-14 (Aug. 2026); Tax Foundation analysis*
+Under §163(j), a taxpayer's deduction for **business interest expense is generally limited to the sum of business interest income plus 30% of the taxpayer's adjusted taxable income (ATI)**. The One Big Beautiful Bill Act changed the ATI computation: for tax years beginning after December 31, 2024, taxpayers again **add back depreciation, amortization, and depletion (the "EBITDA standard")** when computing ATI — permanently restoring the more generous pre-2022 standard. Electing taxpayers may instead use the EBIT standard. Taxpayers with small average annual gross receipts (under the §448(c) inflation-adjusted threshold) remain exempt. Disallowed business interest is generally carried forward indefinitely. The IRS's FS-2026-14 FAQs address the limitation's application post-OBBBA.
+---
+---
 
 ### C Corporation (C corp)
 *Sources (1): Tax Foundation TaxEDU Glossary*
@@ -1528,6 +1538,8 @@ Glossary
 ### Conservation easements
 *Sources (2): TurboTax/Intuit Tax Terms Glossary; TaxGPT Tax Glossary*
 If you've donated a conservation easement to a qualified organization, such as a conservation group or a state or local government, you may be eligible for a tax deduction. A conservation easement is a voluntary agreement that restricts the development of your property, typically to preserve its natural or historic value. By donating this easement, you can deduct the resulting decrease in your property's value from your taxable income. This can provide a significant tax benefit while also supporting conservation efforts.
+
+**2026 enforcement update (IR-2026-95, Aug. 19, 2026):** The IRS established a dedicated **Office of Conservation Easements** to centralize technical expertise and coordinate policy, enforcement, and case-resolution strategy for §170(h) easement cases, working with Treasury and the Office of Chief Counsel. As part of this transition, the IRS **ended its uniform settlement initiative** (the May 13, 2026 program): no new uniform settlement letters will be issued and deadlines for accepting previously issued offers are withdrawn. Taxpayers with pending cases may still request settlement through their assigned IRS examination or Chief Counsel representative on the same standardized terms; prior elections remain in effect and will be processed per their terms. The shift does not signal a more favorable standard offer.
 **Additional context from other sources:**
 
 > If you donate an easement to a conservation group or a state or local government to restrict development of your property, you can typically deduct the resulting decline-in-value of your property as an itemized deduction.

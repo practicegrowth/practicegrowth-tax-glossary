@@ -3,7 +3,7 @@
 > Maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**
 ---
 
-**Last updated:** August 11, 2026
+**Last updated:** September 4, 2026
 **Entries:** 36 terms | Chunk: J-L
 ---
 

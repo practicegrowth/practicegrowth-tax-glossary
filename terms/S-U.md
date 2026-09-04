@@ -3,8 +3,8 @@
 > Maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**
 ---
 
-**Last updated:** August 11, 2026
-**Entries:** 176 terms | Chunk: S-U
+**Last updated:** September 4, 2026
+**Entries:** 180 terms | Chunk: S-U
 ---
 
 ## T
@@ -85,9 +85,18 @@ When filing federal taxes, some taxpayers who itemize may be able to deduct cert
 ---
 ---
 
+
+### Saver's Match
+*Sources (2): IRS.gov Credits and Deductions (Saver's Match); IRS Notice 2026-48*
+The Saver's Match is a federal matching-contribution program under IRC §6433 (enacted by the One Big Beautiful Bill Act) that **replaces the Saver's Credit starting in 2027** (first federal match payments in 2028). The federal government matches up to **50% of retirement contributions up to $2,000 per year — a maximum match of $1,000 annually (inflation-indexed)** — paid directly into the eligible taxpayer's retirement account. Designed for low- and moderate-income taxpayers; the match phases down at higher incomes and is subject to the program's eligibility and contribution rules. Treasury and the IRS announced intent to issue proposed regulations and requested public comments on Saver's Match contribution issues (due Oct. 5, 2026) in Notice 2026-48. See also: Saver's credit.
+---
+---
+
 ### Saver's credit
 *Sources (2): TurboTax/Intuit Tax Terms Glossary; TaxGPT Tax Glossary*
 The Saver's Credit is a tax credit for low- and moderate-income taxpayers who contribute to a retirement plan, such as an IRA or 401(k). The credit can reduce overall tax liability and encourage retirement savings.
+
+**2026 update — Saver's Match transition:** Under the One Big Beautiful Bill Act (§6433), the Saver's Credit is being replaced by the **Saver's Match** program starting in 2027 (first federal match payments in 2028). The Saver's Match provides a 50% federal match on up to $2,000 of annual retirement contributions (maximum $1,000 per year, inflation-indexed) deposited directly into the taxpayer's retirement account. See IRS Notice 2026-48, which requests public comments on Saver's Match contribution issues (due Oct. 5, 2026) and announced Treasury/IRS intent to issue proposed regulations. See also: Saver's Match.
 **Additional context from other sources:**
 
 > See Retirement Savings Contribution Credit.
@@ -235,7 +244,9 @@ for real estate transfers, any residence that is not the primary residence of th
 
 ### Section 179 Deduction
 *Sources (1): TaxGPT Tax Glossary*
-Section 179 deduction allows businesses to immediately expense the cost of qualifying property, such as equipment and machinery, rather than depreciating it over time. The deduction has an annual limit, and the property must be used more than 50% for business.
+Section 179 deduction allows businesses to immediately expense the cost of qualifying property, such as equipment and machinery, rather than depreciating it over time. The property must be used more than 50% for business.
+
+**OBBBA limits (2025):** The One Big Beautiful Bill Act raised the Section 179 expensing limit to **$2.5 million**, with the phase-out threshold raised to **$4 million** of qualifying property placed in service; both amounts are indexed for inflation beginning in 2025. See IRS Publication 946 (2025). Section 179 expensing remains separate from bonus depreciation (§168(k)), which OBBBA permanently restored at 100% — taxpayers may claim both, subject to the interplay rules.
 ---
 ---
 
@@ -292,6 +303,12 @@ Similar to Social Security and Medicare taxes. The self-employment tax rate is 1
 
 > The amount a self-employed taxpayer must pay in Social Security and Medicare taxes, similar to those withheld from the pay of regular employees. The current self-employment tax rate is 15.3% (12.4% for Social Security and 2.9% for Medicare).
 
+---
+---
+
+### Senior Deduction
+*Sources (2): One Big Beautiful Bill Act (§70200); IRS guidance on OBBBA individual provisions*
+An additional **$6,000 above-the-line deduction for taxpayers age 65 or older** (by the end of the tax year), available for tax years **2025 through 2028** under the One Big Beautiful Bill Act. Available to both itemizers and non-itemizers; phases out at modified adjusted gross income of $75,000 single / $150,000 married filing jointly (reduced $6 for every $100 of MAGI over the threshold). Cannot be claimed by a dependent. Designed as a temporary supplement to the standard deduction for seniors.
 ---
 ---
 
@@ -733,6 +750,12 @@ The official body of federal tax laws, including tax rules and regulations.
 ---
 ---
 
+### Tax Compliance Report
+*Sources (1): IRS.gov newsroom (digital tax compliance reporting initiative)*
+A new **digitally authenticated IRS report** that consolidates a taxpayer's key compliance data — filing history, account balance and payments, and outstanding notices or issues — into a single authenticated document taxpayers and authorized representatives can retrieve online. Intended to simplify proof-of-compliance for lending, licensing, and representation workflows and to reduce reliance on ad-hoc transcripts. Access requires identity verification through the IRS's online account authentication process. (As of 2026, the IRS has announced the capability; practitioners should confirm current availability and scope in IRS online account tools.)
+---
+---
+
 ### Tax Compliance Officer (TCO)
 *Sources (1): Vermont Department of Taxes Glossary*
 employees of the Vermont Department of Taxes who perform audits and collection work on outstanding tax liabilities
@@ -968,6 +991,12 @@ This can mean different things. It can refer to income that is taxable (such as 
 
 > The amount of income used to determine how much a taxpayer or company owes in a given tax year.
 
+---
+---
+
+### Tax Gap
+*Sources (2): IRS Tax Gap studies; Tax Foundation analysis*
+The difference between **total taxes owed and taxes paid on time** — the IRS's measure of voluntary-compliance shortfalls. The IRS's most recent projections estimated a gross tax gap of roughly **$696 billion annually** (tax years 2014-2016 baseline), composed of nonfiling, underreporting, and underpayment of taxes; enforcement, policy changes, and voluntary-compliance initiatives target components of the gap. The tax gap is the analytic basis for IRS enforcement-resource decisions and for legislative proposals on information reporting (e.g., broker and payment-platform reporting expansions).
 ---
 ---
 

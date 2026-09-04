@@ -3,8 +3,8 @@
 > Maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**
 ---
 
-**Last updated:** August 11, 2026
-**Entries:** 216 terms | Chunk: V-Z
+**Last updated:** September 4, 2026
+**Entries:** 218 terms | Chunk: V-Z
 ---
 
 ## V
@@ -72,6 +72,12 @@ The concept that net tax burden should be higher on people with higher levels of
 
 > A concept where people of different income levels should pay different tax rates or percentages of their incomes as taxes. “Unequals should be tax unequally.”
 
+---
+---
+
+### Vehicle Miles Traveled (VMT) Tax
+*Sources (2): Tax Foundation analysis; state pilot program documentation*
+A proposed road-usage charge levied **per mile driven** rather than per gallon of fuel purchased — advanced as a long-term replacement for motor-fuel excise taxes as vehicle fuel efficiency and electrification erode gas-tax revenues. The federal government and several states have run VMT pilot programs (using odometer readings, telematics devices, or third-party reporting); Oregon's OReGO is the longest-running state pilot. Implementation raises privacy, administration, and interstate-allocation questions. **Watchlist status:** no VMT tax is currently in force as a broad-based federal or state tax; track federal surface-transportation reauthorization and state pilot outcomes.
 ---
 ---
 
@@ -554,8 +560,10 @@ See Instead.com Glossary for 'What are Qualified research expenses?'.
 ---
 
 ### What are Qualified tips under OBBBA?
-*Sources (1): Instead.com Tax Glossary*
-See Instead.com Glossary for 'What are Qualified tips under OBBBA?'.
+*Sources (2): Instead.com Tax Glossary; IRS Fact Sheet FS-2026-13 (August 2026)*
+Under the One Big Beautiful Bill Act (§224), "qualified tips" are cash tips received by an individual in an occupation that customarily and regularly received tips on or before December 31, 2024, as listed by the Treasury Department — generally voluntarily reported tips that also appear on Form W-2, Form 4137, or Form 1099 filings. Qualifying tips are the input to the "No Tax on Tips" above-the-line deduction (up to $12,500 per individual / $25,000 joint, phased out at higher modified adjusted gross incomes) for tax years 2025–2028.
+
+**August 2026 alignment (FS-2026-13):** The IRS's revised FAQs (superseding FS-2026-01) confirm that only tips **separately reported** on the employee's Form W-2 (Box 12, code TT, starting tax year 2026) or other required information returns are deductible under §225(a); unreported or non-FLSA-context payments do not qualify. Employee-owners holding at least a 20% bona fide ownership interest who are actively engaged in management are generally treated as exempt executives and are not eligible for the deduction.
 ---
 ---
 
@@ -638,8 +646,18 @@ See Instead.com Glossary for 'What are the Rental property deductions for landlo
 ---
 
 ### What are Trump accounts?
-*Sources (1): Instead.com Tax Glossary*
-See Instead.com Glossary for 'What are Trump accounts?'.
+*Sources (3): Instead.com Tax Glossary; IRS.gov Newsroom (Notice 2026-48 guidance on Trump Accounts); Working Families Tax Cuts Act statutory text*
+Trump Accounts are tax-advantaged investment accounts for children established under the One Big Beautiful Bill Act. Treasury will deposit a **$1,000 government contribution** into a Trump Account for each eligible U.S. citizen born between January 1, 2025, and December 31, 2028, if the election is made on **Form 4547, Trump Account Election(s)** (draft posted by the IRS; contributions begin July 4, 2026). Families and third parties may make additional contributions (within annual limits).
+
+**Eligible investments:** Account assets must generally be held in a separate segregated account invested in a diversified fund tracking a broad-based index (e.g., a mutual fund or ETF tracking an eligible index such as the S&P 500 or total U.S. stock market), per the eligible-investment rules issued with the IRS's Trump Accounts guidance.
+
+**Growth period:** See also: Trump Account Growth Period — the account's restricted-access phase, which generally ends when the beneficiary turns 17, after which distributions become available subject to the statute's rules (treated like a traditional IRA thereafter).
+---
+---
+
+### Trump Account Growth Period
+*Sources (2): IRS.gov Newsroom (Trump Accounts guidance); Working Families Tax Cuts Act statutory text*
+The **growth period** of a Trump Account is the restricted-access phase of the account beginning with contribution of the initial $1,000 government seed deposit (or first contribution) and generally **ending when the beneficiary turns age 17**. During the growth period, contributions are limited (generally $5,000 per year plus rollovers from certain qualified tuition programs), assets must be held in eligible investments (a diversified fund tracking a broad-based index), and distributions are generally prohibited except for specific limited exceptions (e.g., certain rollovers and disability exceptions). After the growth period ends, the account is treated under rules generally consistent with traditional IRA rules (taxable distributions, early-withdrawal penalties for non-qualified amounts). See also: What are Trump accounts?
 ---
 ---
 

@@ -3,8 +3,8 @@
 > Maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**
 ---
 
-**Last updated:** August 11, 2026
-**Entries:** 102 terms | Chunk: P-R
+**Last updated:** September 4, 2026
+**Entries:** 106 terms | Chunk: P-R
 ---
 
 ## P
@@ -28,6 +28,12 @@ A taxpayer who must file a state income tax return, but only lives within the st
 
 > A person who lived in a particular state for only part of the year but must file a state income tax return there.
 
+---
+---
+
+### Paid Family and Medical Leave Credit (§45S)
+*Sources (2): IRC §45S (as amended by OBBBA); IRS guidance on employer PFML credit*
+A **general business credit for eligible employers** that provide paid family and medical leave to qualifying employees under a written policy meeting statutory minimums. Employers claim a percentage of wages paid during leave (at least two-thirds of regular wages, capped at 12 weeks), with the credit rate scaled to the policy's wage-replacement level. The One Big Beautiful Bill Act **made §45S permanent** and expanded it. Two computation approaches exist: the **wage method** (credit based on wages paid during leave) and the **premium method** (credit based on premiums paid for insurance or bond coverage providing PFML benefits) — an employer may use only one method per year. The credit applies to wages for which the employer does not claim certain other wage credits, and anti-double-counting rules apply.
 ---
 ---
 
@@ -56,6 +62,18 @@ Pass-through entities (PTEs) are business structures where income, deductions, a
 
 > A pass-through entity is a legal business structure not subject to corporate income tax because it passes profits on to the owner. Pass-through entities include S-corporations, limited liability companies (LLCs), sole proprietorships, and partnerships.
 
+---
+---
+
+### Qualified Overtime Deduction (§225)
+*Sources (2): IRC §225 (OBBBA); IRS Fact Sheet FS-2026-13 (Aug. 2026, superseding FS-2026-01)*
+An above-the-line deduction of up to **$12,500 per individual return ($25,000 joint)** of **qualified overtime compensation** required under section 7 of the Fair Labor Standards Act, for tax years **2025-2028**. Available whether the taxpayer itemizes or takes the standard deduction; phases out above modified adjusted gross income of $150,000 single / $300,000 joint. Only overtime compensation **separately reported** on Form W-2 (Box 12, code TT, starting tax year 2026) or other required information returns qualifies (per §225(a)); overtime not required by the FLSA is not eligible. Employee-owners with a 20%-or-more bona fide ownership interest who are actively engaged in management are generally treated as exempt executives and not eligible. See companion term: Qualified tips (FS-2026-13 alignment). See also: No Tax on Tips.
+---
+---
+
+### Qualified Production Property (§168(n))
+*Sources (2): IRC §168(n) (OBBBA); IRS Publication 946 (2025)*
+A new class of **nonresidential real property used as an integral part of a qualified production activity** (manufacturing, production, or refining of tangible personal property in the U.S.) eligible for an elective **100% expensing deduction** in the year placed in service — replacing the prior up-to-39-year depreciation for such structures. Requirements: construction began after January 19, 2025 and before January 1, 2029; placed in service in the U.S. before January 1, 2031; original use begins with the taxpayer (narrow exceptions apply); property not leased to another party (including related parties); excludes portions used for offices, administration, lodging, parking, sales, research, or software engineering unrelated to the qualified production activity. See also: Bonus Depreciation; Section 179 Deduction.
 ---
 ---
 
@@ -775,9 +793,17 @@ See Tax1099.com Glossary for 'Reverse Mortgages and Taxes'.
 ---
 ---
 
+### Qualified Domestic Trust (QDT)
+*Sources (2): IRC §2056A; Treasury Decision T.D. 10050 (final regulations)*
+A trust that permits a non-citizen surviving spouse to qualify for the **unlimited marital deduction** for estate and gift tax purposes. Because a non-citizen spouse is not eligible for the standard marital deduction, property passing to a QDT escapes estate tax at the first spouse's death only if the trust meets strict statutory requirements: at least one trustee must be an individual citizen of the United States or a domestic corporation; no distribution of principal may be made unless the U.S. trustee has the right to recapture the estate tax (other than certain limited distributions); and the trust must meet documentation and IRS-approval conditions. T.D. 10050 adopted final regulations governing QDT qualification, trustee requirements, and the recapture mechanism.
+---
+---
+
 ### Rollover
 *Sources (4): IRS VITA Glossary; TurboTax/Intuit Tax Terms Glossary; TaxGPT Tax Glossary; NPBC Tax Glossary*
 A rollover is a tax-free transfer of funds from one individual retirement account (IRA) to another or from a company-sponsored retirement plan to an IRA. This allows you to consolidate your retirement savings or switch to a new plan without incurring taxes or penalties. However, it's essential to follow the rules: if you take possession of the funds, you must deposit them into the new IRA within 60 days to avoid taxes and penalties. Be aware that if you're rolling over funds from a company plan to an IRA, 20% of the amount will be automatically withheld for the IRS, even though the rollover is tax-free. To avoid this withholding, consider using the direct transfer method, which allows you to move funds directly from the company plan to the IRA without taking possession of the money. See Direct Transfer for more information.
+
+**2026 update — Notice 2026-49:** Under SECURE 2.0 Act §324, Treasury and the IRS issued **Notice 2026-49** providing optional sample forms (four forms) and a proposed five-step process to simplify and standardize direct rollovers between retirement plans and IRAs. These sample forms and protocols are voluntary standardization aids for plan sponsors and participants (comments were due Oct. 23, 2026); they do not change the underlying rollover rules above.
 **Additional context from other sources:**
 
 > Generally, a rollover is a tax-free distribution to the taxpayer from one retirement account (traditional IRA or employer's pension plan) that rolls over into a similar retirement account within 60 days. top * * * ## S

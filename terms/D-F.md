@@ -3,8 +3,8 @@
 > Maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**
 ---
 
-**Last updated:** August 11, 2026
-**Entries:** 211 terms | Chunk: D-F
+**Last updated:** September 4, 2026
+**Entries:** 212 terms | Chunk: D-F
 ---
 
 ## D
@@ -44,6 +44,12 @@ Deductions are write-offs you are permitted to subtract from your gross income t
 ### Deferred tax assets
 *Sources (1): Thomson Reuters Tax Glossary*
 Deferred tax assets (DTA) appear on the corporate balance sheet and are intangible, financial assets that are recoverable in the future. DTAs are the opposite of deferred tax liabilities. Typically, they are created when there are temporary differences between a company’s pre-tax book income and its taxable income.
+---
+---
+
+### Digital Advertising Tax (state, watchlist)
+*Sources (2): Maryland Comptroller (Digital Advertising Services tax); Tax Foundation analysis (Aug. 14, 2026)*
+A state-level excise tax on annual global revenues derived from digital advertising services — **Maryland's Digital Advertising Tax** (enacted 2021) is the leading example, levying on digital advertising revenue with rates scaled by global annual revenue. Maryland's tax was **struck down by the Maryland Tax Court in August 2026** following constitutional challenges (including Internet Tax Freedom Act discrimination arguments), per Tax Foundation analysis — a major development for multistate advertisers and ad-tech businesses. Other states have studied similar measures. **Watchlist status:** the area is in flux (litigation, appeals, and replica statutes in other states); monitor before advising clients.
 ---
 ---
 
