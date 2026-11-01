@@ -18,6 +18,10 @@ Decision-support guides comparing commonly confused tax concepts. Each compariso
 |---|---|---|
 | Texas | Texas Franchise Tax | [`texas-franchise-tax.md`](texas-franchise-tax.md) |
 
+## Related reference
+
+Evaluating the technology behind these workflows? See [Awesome Tax Firm Tech](https://github.com/practicegrowth/awesome-tax-firm-tech) — a curated reference for tax-firm technology with vendor-neutral [evaluation worksheets](https://github.com/practicegrowth/awesome-tax-firm-tech/tree/main/guides) for product comparisons, pilots, and decision records.
+
 ## Format
 
 Each comparison follows a consistent structure:
