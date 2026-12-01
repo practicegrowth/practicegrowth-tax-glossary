@@ -112,6 +112,12 @@ This comparison is part of the **[PracticeGrowth Tax Glossary](https://www.Pract
 
 ---
 
+## Related reference
+
+Evaluating the technology behind these workflows? See [Awesome Tax Firm Tech](https://github.com/practicegrowth/awesome-tax-firm-tech) — a curated PracticeGrowth reference for tax-firm technology with vendor-neutral [evaluation worksheets](https://github.com/practicegrowth/awesome-tax-firm-tech/tree/main/guides) for product comparisons, pilots, and decision records. Aligning firm staff on shared terminology first? The full glossary index is in this repo's [`README.md`](README.md).
+
+---
+
 *Last reviewed: [Month Year] · [PracticeGrowth.Tech](https://www.PracticeGrowth.tech)*
 ```
 
@@ -153,6 +159,7 @@ These should appear in every entry:
 | "About This Resource" footer | Entity association — Google associates PGT brand with tax authority content |
 | Share encouragement line | Drives social distribution without being pushy |
 | Cross-reference to full glossary | Internal link equity, keeps users in the PGT ecosystem |
+| Related-reference footer to Awesome Tax Firm Tech (guides index) | Cross-repo mesh — every comparison page links the sibling repo |
 | Specific CTA matching the topic | e.g., entity comparison → "talk to a CPA about entity selection" |
 
 ---
