@@ -136,3 +136,9 @@ This entry is part of the **[PracticeGrowth Tax Glossary](https://www.PracticeGr
 ---
 
 *Last reviewed: August 2026 · [PracticeGrowth.Tech](https://www.PracticeGrowth.tech)*
+
+---
+
+## Related reference
+
+Evaluating the technology behind these workflows? See [Awesome Tax Firm Tech](https://github.com/practicegrowth/awesome-tax-firm-tech) — a curated PracticeGrowth reference for tax-firm technology with vendor-neutral [evaluation worksheets](https://github.com/practicegrowth/awesome-tax-firm-tech/tree/main/guides) for product comparisons, pilots, and decision records. Aligning firm staff on shared terminology first? The full glossary index is in this repo's [`README.md`](README.md).

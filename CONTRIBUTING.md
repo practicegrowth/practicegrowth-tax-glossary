@@ -4,6 +4,8 @@
 
 This is an open-source tax glossary maintained by **[PracticeGrowth.Tech](https://www.PracticeGrowth.tech)**. We welcome contributions that improve accuracy, expand coverage, or enhance clarity.
 
+> **Related PracticeGrowth reference:** [Awesome Tax Firm Tech](https://github.com/practicegrowth/awesome-tax-firm-tech) — our curated reference for tax-firm technology, with vendor-neutral evaluation worksheets contributors can cite when a term involves tool or workflow decisions.
+
 ## Scope
 
 We accept terms related to:
